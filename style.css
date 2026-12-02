@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root { --ink:#172033; --muted:#64748b; --blue:#4967e8; --pale:#f3f6ff; --line:#e5eaf3; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; color:var(--ink); font-family:'DM Sans',sans-serif; line-height:1.65; }
+.container { width:min(1080px, 90%); margin:auto; }
+.site-header { position:sticky; top:0; z-index:5; background:rgba(255,255,255,.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+.nav { min-height:72px; display:flex; align-items:center; justify-content:space-between; }
+.logo { font:700 1.5rem 'Space Grotesk',sans-serif; text-decoration:none; color:var(--ink); }
+.logo span, .hero h1 span { color:var(--blue); }
+.nav-links { display:flex; gap:26px; }
+.nav-links a { color:var(--muted); text-decoration:none; font-weight:600; font-size:.94rem; }
+.nav-links a:hover { color:var(--blue); }
+.hero { min-height:590px; display:grid; grid-template-columns:1.4fr .8fr; align-items:center; gap:60px; padding-top:65px; padding-bottom:65px; }
+.eyebrow { color:var(--blue); font-size:.75rem; font-weight:700; letter-spacing:.16em; }
+h1,h2,h3 { font-family:'Space Grotesk',sans-serif; line-height:1.15; }
+.hero h1 { font-size:clamp(2.8rem,6vw,4.6rem); margin:16px 0 10px; letter-spacing:-.05em; }
+.hero h2 { font-size:1.45rem; margin:0 0 18px; color:#46536b; }
+.intro,.section-text { color:var(--muted); max-width:610px; font-size:1.06rem; }
+.actions { display:flex; gap:13px; flex-wrap:wrap; margin-top:30px; }
+.button { display:inline-block; padding:12px 20px; border-radius:9px; text-decoration:none; font-weight:700; transition:transform .2s, box-shadow .2s; }
+.button:hover { transform:translateY(-2px); }
+.primary { background:var(--blue); color:white; box-shadow:0 8px 20px #4967e833; }
+.secondary { color:var(--ink); border:1px solid var(--line); }
+.hero-card { background:linear-gradient(145deg,#eef2ff,#f8faff); border:1px solid #e2e8ff; border-radius:24px; min-height:310px; display:flex; flex-direction:column; justify-content:center; align-items:center; box-shadow:0 25px 60px #243b7a12; }
+.avatar { width:150px; height:150px; border-radius:50%; display:grid; place-items:center; background:linear-gradient(135deg,#4967e8,#8b9cff); color:white; font:700 3.2rem 'Space Grotesk',sans-serif; box-shadow:0 15px 35px #4967e844; }
+.hero-card p { font-weight:700; margin:22px 0 2px; }
+.hero-card span { color:var(--muted); font-size:.85rem; }
+.section { padding-top:85px; padding-bottom:85px; }
+.section h2,.contact-section h2 { font-size:clamp(2rem,4vw,2.8rem); margin:8px 0 20px; letter-spacing:-.04em; }
+.section-muted { background:var(--pale); }
+.skill-list { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+.skill-list span,.tag { background:white; border:1px solid var(--line); border-radius:999px; padding:9px 16px; color:#46536b; font-weight:600; font-size:.9rem; }
+.project-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:30px; }
+.project { padding:26px; border:1px solid var(--line); border-radius:16px; background:white; }
+.project-number { color:var(--blue); font-weight:700; font-size:.8rem; }
+.project h3 { margin:15px 0 10px; font-size:1.25rem; }
+.project p { color:var(--muted); min-height:105px; }
+.tag { display:inline-block; padding:5px 11px; font-size:.78rem; background:var(--pale); }
+.contact-section { background:#172033; color:white; text-align:center; }
+.contact-section .eyebrow { color:#aebcff; }
+.contact-section p:not(.eyebrow) { color:#c5ccda; margin-bottom:26px; }
+.footer { padding:22px 0; color:var(--muted); font-size:.88rem; text-align:center; }
+@media(max-width:760px) { .nav { align-items:flex-start; padding:17px 0; gap:12px; flex-direction:column; } .nav-links { gap:15px; flex-wrap:wrap; } .hero { grid-template-columns:1fr; gap:35px; min-height:auto; padding-top:65px; } .hero-card { min-height:250px; } .project-grid { grid-template-columns:1fr; } .project p { min-height:0; } .section { padding-top:65px; padding-bottom:65px; } }
