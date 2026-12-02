@@ -3,17 +3,11 @@ frontend:
   phases:
     preBuild:
       commands:
-        - echo "Starting Amplify CI/CD for Nasir Khan portfolio"
+        - npm install
     build:
       commands:
-        - echo "Static site - no build step needed"
-        - echo "Checking required files..."
-        - test -f index.html
-        - test -f style.css
-        - test -f script.js
+        - npm run build
   artifacts:
-    baseDirectory: /
+    baseDirectory: dist
     files:
-      - index.html
-      - style.css
-      - script.js
+      - '**/*'
