@@ -1,0 +1,9 @@
+{
+  "name": "nasir-khan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static portfolio website deployed with AWS Amplify",
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html style.css script.js dist/"
+  }
+}
